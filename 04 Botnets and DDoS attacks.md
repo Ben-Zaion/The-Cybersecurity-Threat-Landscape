@@ -14,7 +14,7 @@
 
 - **Use firewalls** or web application firewalls to detect and block abnormal traffic, but be aware they can be overwhelmed.
 
-- Employ load balancers or content delivery networks to **distribute traffic and reduce the impact of attacks.**
+- Employ load balancers or **content delivery networks to distribute traffic and reduce the impact of attacks.**
 
 - Consider specialized DDoS defense services and **maintain network monitoring** for early attack detection.
 
